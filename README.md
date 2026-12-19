@@ -63,7 +63,7 @@
 <h3 align="center">→ Badges</h3>
 
 <div align="center">
-  <img src="assets/hacktoberfest-badges.png" width="100%" alt="Holopin x Hacktoberfest badges" />
+  <img src="https://assets.holopin.io/hf2025levels/lvl5-human.webp" width="120" alt="Hacktoberfest 2025 Level 1" />
 </div>
 
 <br/>
