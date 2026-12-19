@@ -59,6 +59,15 @@
 
 <br/>
 
+<!-- BADGES SECTION -->
+<h3 align="center">→ Badges</h3>
+
+<div align="center">
+  <img src="assets/hacktoberfest-badges.png" width="100%" alt="Holopin x Hacktoberfest badges" />
+</div>
+
+<br/>
+
 <!-- ANALYTICS SECTION -->
 <h3 align="center">→ Analytics</h3>
 
